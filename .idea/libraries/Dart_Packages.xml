@@ -54,7 +54,7 @@
         <entry key="flutter">
           <value>
             <list>
-              <option value="$USER_HOME$/Downloads/flutter 2/packages/flutter/lib" />
+              <option value="$USER_HOME$/development/flutter/packages/flutter/lib" />
             </list>
           </value>
         </entry>
@@ -68,14 +68,14 @@
         <entry key="flutter_localizations">
           <value>
             <list>
-              <option value="$USER_HOME$/Downloads/flutter 2/packages/flutter_localizations/lib" />
+              <option value="$USER_HOME$/development/flutter/packages/flutter_localizations/lib" />
             </list>
           </value>
         </entry>
         <entry key="flutter_test">
           <value>
             <list>
-              <option value="$USER_HOME$/Downloads/flutter 2/packages/flutter_test/lib" />
+              <option value="$USER_HOME$/development/flutter/packages/flutter_test/lib" />
             </list>
           </value>
         </entry>
@@ -159,7 +159,7 @@
         <entry key="sky_engine">
           <value>
             <list>
-              <option value="$USER_HOME$/Downloads/flutter 2/bin/cache/pkg/sky_engine/lib" />
+              <option value="$USER_HOME$/development/flutter/bin/cache/pkg/sky_engine/lib" />
             </list>
           </value>
         </entry>
@@ -208,8 +208,8 @@
         <entry key="vector_math">
           <value>
             <list>
-              <option value="$USER_HOME$/.pub-cache/hosted/pub.dev/vector_math-2.4.3/lib" />
               <option value="$USER_HOME$/.pub-cache/hosted/pub.dev/vector_math-2.4.4/lib" />
+              <option value="$USER_HOME$/.pub-cache/hosted/pub.dev/vector_math-2.4.3/lib" />
             </list>
           </value>
         </entry>
@@ -251,10 +251,10 @@
       <root url="file://$USER_HOME$/.pub-cache/hosted/pub.dev/vector_math-2.4.3/lib" />
       <root url="file://$USER_HOME$/.pub-cache/hosted/pub.dev/vector_math-2.4.4/lib" />
       <root url="file://$USER_HOME$/.pub-cache/hosted/pub.dev/vm_service-15.4.0/lib" />
-      <root url="file://$USER_HOME$/Downloads/flutter 2/bin/cache/pkg/sky_engine/lib" />
-      <root url="file://$USER_HOME$/Downloads/flutter 2/packages/flutter/lib" />
-      <root url="file://$USER_HOME$/Downloads/flutter 2/packages/flutter_localizations/lib" />
-      <root url="file://$USER_HOME$/Downloads/flutter 2/packages/flutter_test/lib" />
+      <root url="file://$USER_HOME$/development/flutter/bin/cache/pkg/sky_engine/lib" />
+      <root url="file://$USER_HOME$/development/flutter/packages/flutter/lib" />
+      <root url="file://$USER_HOME$/development/flutter/packages/flutter_localizations/lib" />
+      <root url="file://$USER_HOME$/development/flutter/packages/flutter_test/lib" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

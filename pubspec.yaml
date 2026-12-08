@@ -4,8 +4,8 @@ description: >-
   (ChordPro): key-aware transpose, key detection, pinch zoom and an editor
   on the sheet.
 version: 0.1.0
-# homepage: https://github.com/<you>/chord_sheet
-# repository: https://github.com/<you>/chord_sheet
+repository: https://github.com/johnson1940/chord_sheet
+issue_tracker: https://github.com/johnson1940/chord_sheet/issues
 screenshots:
   - description: >-
       A song with chords typed above the words and in [brackets], section

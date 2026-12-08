@@ -22,7 +22,7 @@ Amazing grace, how sweet the sound
 
 | In the key of G | Transposed to F |
 |:-:|:-:|
-| <img src="doc/screenshots/song.jpg" width="300" alt="Amazing Grace in ChordSheetView: section labels, chords typed above the words lined up over their letters, and a line of chords only"> | <img src="doc/screenshots/transposed.jpg" width="300" alt="The same song transposed down to F, with the original chords in small grey text after the inline ones"> |
+| ![Amazing Grace in G, with chords above the lyrics](https://raw.githubusercontent.com/johnson1940/chord_sheet/main/doc/screenshots/song.jpg) | ![Amazing Grace transposed to F, with the original chords shown](https://raw.githubusercontent.com/johnson1940/chord_sheet/main/doc/screenshots/transposed.jpg) |
 
 * **Chords stay where they were typed.** Chords above the words are lined up
   in the phone's own (proportional) font, the way they were typed, so each
@@ -225,9 +225,10 @@ Ideas for what comes next. Tell us which you would use most:
 
 ## Feedback and issues
 
+[GitHub repository](https://github.com/johnson1940/chord_sheet) · [Report an issue](https://github.com/johnson1940/chord_sheet/issues)
+
 Found a song that doesn't show right, or something that doesn't work as
-you expect? Please open an issue on the GitHub repository linked from this
-page, with:
+you expect? Please include the following in your issue:
 
 * the few lines of the song that go wrong (a short excerpt, or a song of
   your own, rather than a whole copyrighted song),
