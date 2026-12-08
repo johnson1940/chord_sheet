@@ -1,0 +1,37 @@
+name: chord_sheet
+description: >-
+  Show and edit songs with chords, typed above the words or in [brackets]
+  (ChordPro): key-aware transpose, key detection, pinch zoom and an editor
+  on the sheet.
+version: 0.1.0
+# homepage: https://github.com/<you>/chord_sheet
+# repository: https://github.com/<you>/chord_sheet
+screenshots:
+  - description: >-
+      A song with chords typed above the words and in [brackets], section
+      labels and a line of chords only.
+    path: doc/screenshots/song.jpg
+  - description: >-
+      The same song transposed from G to F, chords spelled for the key, with
+      the original chords shown small.
+    path: doc/screenshots/transposed.jpg
+topics:
+  - music
+  - chords
+  - lyrics
+  - chordpro
+  - guitar
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
