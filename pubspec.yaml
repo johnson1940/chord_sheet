@@ -3,7 +3,7 @@ description: >-
   Show and edit songs with chords, typed above the words or in [brackets]
   (ChordPro): key-aware transpose, key detection, pinch zoom and an editor
   on the sheet.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/johnson1940/chord_sheet
 issue_tracker: https://github.com/johnson1940/chord_sheet/issues
 screenshots:

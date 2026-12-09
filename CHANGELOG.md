@@ -1,3 +1,7 @@
+## 0.1.1
+
+* Fix the screenshot links in the pub.dev README.
+
 ## 0.1.0
 
 First release.

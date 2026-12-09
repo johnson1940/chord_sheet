@@ -22,7 +22,7 @@ Amazing grace, how sweet the sound
 
 | In the key of G | Transposed to F |
 |:-:|:-:|
-| ![Amazing Grace in G, with chords above the lyrics](https://raw.githubusercontent.com/johnson1940/chord_sheet/main/doc/screenshots/song.jpg) | ![Amazing Grace transposed to F, with the original chords shown](https://raw.githubusercontent.com/johnson1940/chord_sheet/main/doc/screenshots/transposed.jpg) |
+| ![Amazing Grace in G, with chords above the lyrics](https://pub.dev/packages/chord_sheet/versions/0.1.0/gen-res/gen/doc/screenshots/song.webp) | ![Amazing Grace transposed to F, with the original chords shown](https://pub.dev/packages/chord_sheet/versions/0.1.0/gen-res/gen/doc/screenshots/transposed.webp) |
 
 * **Chords stay where they were typed.** Chords above the words are lined up
   in the phone's own (proportional) font, the way they were typed, so each
